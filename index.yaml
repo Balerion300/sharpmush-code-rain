@@ -1,0 +1,6 @@
+packages:
+  - path: theme-code-rain/
+    name: Code Rain
+    package: theme-code-rain
+    version: 1.0.0
+    description: "A green phosphor SharpMUSH portal theme with falling glyphs, scanlines, and optional portrait tint."
